@@ -1169,6 +1169,12 @@ if df_sesion_tabla.empty and not es_comparativa:
     st.info("No hay datos para esta fecha con esos filtros.")
 
 # =============================================================================
+# 6.A PERFILES DE CARGA (dispersión: jugadores entre sí o sesiones de un jugador)
+# =============================================================================
+from perfiles_gps import render_perfiles
+render_perfiles(df_master, pos_de, movil, fecha_datetime)
+
+# =============================================================================
 # 6.B RATIO AGUDO:CRÓNICO PONDERADO (ACWR EWMA 7:21 DÍAS)
 # =============================================================================
 st.markdown("---")
